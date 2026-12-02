@@ -4,38 +4,38 @@
     "supported_by_review_note": 282
   },
   "annotation_records": 283,
-  "canonical_facts_sha256": "e6c3078e44217039eff075b5a1c9c7765ba36b2b4f0a28584408b1aafecd577c",
+  "canonical_facts_sha256": "d7452bcb2579bf4ab3b4da1940891d52188b7380cc4f3168ad262f218cfa65a2",
   "completion_assessment_counts": {
     "parent_context_supported": 14
   },
   "completion_assessment_records": 14,
   "coverage_current_review_records": 501,
   "coverage_reviewed_cells": 489,
-  "dataset_version": "0.22.0",
+  "dataset_version": "0.23.0",
   "figure_artifacts": {
     "absence-tags.svg": {
       "bytes": 341426,
       "path": "docs/figures/absence-tags.svg",
-      "sha256": "47622b40cd1162ddf68413aeaac262526f6c5ec24ab18a4fd46e81684139c832"
+      "sha256": "35df7059f4a80e398eb90bd96e9e3fc42498281e96305f00d7857de0781a37d2"
     },
     "coverage-facets.svg": {
       "bytes": 614229,
       "path": "docs/figures/coverage-facets.svg",
-      "sha256": "c958d842efa022aba54539e898e2291bf6004b6796e47618f5cb0a30eae8b637"
+      "sha256": "8a04fa55dba118e1d8d3550241856c01643e905995cba20a4574456642b34778"
     },
     "coverage-states.svg": {
       "bytes": 495720,
       "path": "docs/figures/coverage-states.svg",
-      "sha256": "cc092e573aa47df911e24929e6f28ea87b485b17362e535825b92b6209b8cfb2"
+      "sha256": "c7fb638d7efbf04c75a78d4ddb48ad05a21c207d52dfd192b9e8965b12b45c62"
     }
   },
-  "figure_source_sha256": "854ddd88ecd39c1bdfd042a54f12fef24d4ca199e6a5852bdb90901d80d1b54d",
+  "figure_source_sha256": "275be8339b1207bac92598b4d5c3abf6500796445740266139d7c4204f71de41",
   "input_sha256": {
     "data/absence_annotations.json": "c5f7d3d36b42762008d41a0a5776da612808cb8fa1e2bc1a3d41f7e321914ef5",
     "data/completion_reviews.json": "a0c2ad94861fd33d357ba2819a06798b1cb98c0ab6666d13fd58f7e397e2cde6",
     "metadata/absence_vocabulary.json": "7ef6380b0cc7a59ed38957bf52b5de80c2770eb514174258b2662e88467c9997",
     "metadata/completion_review_rules.json": "b7f61e3081db62130a22d0cf611c4444d2fa7f8370670ff3e083b65dfe6c1f30",
-    "metadata/normalization_rules.json": "f3c07ef288d04f3e5ce86c7cdf84b9c6d7377657d3d4253ba04548db175769e0",
+    "metadata/normalization_rules.json": "7e9f069e41ca0292e0dae0cc01f46f6c25fdea79bb30aa0a9fce824823dbfbad",
     "metadata/organization_dimensions.json": "a52645dff25ee7a17b80bc5ff07ee12f37949d3c589d0a2853e3be7920b6746e",
     "metadata/relation_projection_rules.json": "32c842c70fa468cfddde9d6463c402f1e4d8f8dd2fd936eef6c265bf8a20e2db",
     "schema/absence_annotation.schema.json": "21c9b862df9ce8e0aa7b8e0e23c3f9a93aa91531f0fd6b258b0f0b20cc731d1c",

@@ -1,0 +1,80 @@
+{
+  "version": "0.22.0",
+  "commit": "b7a7791cff7af68470206432922d92b8ef251ffb",
+  "layers": {
+    "public_followup": {
+      "institution_ids": [
+        "BASE-021",
+        "SUP-003",
+        "SUP-010"
+      ],
+      "record_sha256": {
+        "NSTM-2020-inspection-registration": "69eb0658a6ebcc90e82a2a5ebc50741a369494f982946c0be5c3ce7305c10880",
+        "NSTM-2021-inspection-registration": "40e53022c3d382d89274eff2f5e43170654660b5551f3fea630e98c38e4ce2ab",
+        "NSTM-2022-inspection-registration": "8a63efd3dd221fe38b1caae346c66fb65ae68a237bf0c0b938acf5d977a4f4ea",
+        "TCAM-2025-reported-repaired-25": "a63f59114534e93a1e19af05b20a290c9a8ba15545bf2cc66b34428aac24f393",
+        "TCAM-2025-progress-arrangement-restoration-200": "fbf48c4972e2262ceac9d91b81a5c40bdef37c78318d026fefc0c1f83e2c9be5",
+        "TCAM-undated-condition-inspection-text": "02d9807558d5da7dc469dd28c8c065ada3ae655714a20028dcf99b6a8f3ff2b2",
+        "NSTM-2025-antique-locks-text": "0e78f335262389e1ef1037f4cdf3dca9886803782fe78576f6b660ff6142b07c"
+      }
+    },
+    "private_artist_museums": {
+      "institution_ids": [
+        "PRIV-001",
+        "PRIV-002",
+        "PRIV-003",
+        "PRIV-004",
+        "EXP-PART-YY"
+      ],
+      "record_sha256": {
+        "PA-LMS-family-watercolor-three": "ed06f07028fcee795bb95828f9c9f4c68d315af0f8e5f2c740405a0c9d2c5ada",
+        "PA-JM-2024-environment-text": "bd1b529afd5d202945d3842e1dc7c8cfe322fcfd7fa2413aed0f67560db2a191",
+        "PA-JM-condition-monthly-text": "24c4906e8fd6436fe008bf84d37e7a7b1ae0622596ae816ed24b429d5513fd64",
+        "PA-JM-wood-environment-pest-text": "f1151ffb86f20b68e086792287f1333243ff7b7a08b6974a02bf25a113f83b6b",
+        "PA-JM-2025-open-restoration-program-text": "894768b64754a22dc8bde400c45c10bc7ad0d0c6d1a12d8b71b0fb78e0a67846"
+      }
+    },
+    "private_university_museums": {
+      "institution_ids": [
+        "EXP-PUNI-HKM",
+        "EXP-PUNI-FJU-CTCCC",
+        "EXP-PUNI-ASIA"
+      ],
+      "record_sha256": {
+        "HKM-2020-May-scroll-protection-24": "148e06a7d81bbde2902b9dba23ecbceaa81ffdc15b2e40685368e61235ef2bea",
+        "HKM-2020-report-mounting-16": "7311a5987509f6ee1203dd62bd35f625acc89015c67d68bf1a774bb985f20aa7",
+        "HKM-2020-report-ceramic-1": "70d21e1f9e9bf19c2107bce2da223c8c2666323aabd4c88b8fa7325634de0946",
+        "HKM-2021-report-condition-150": "50ce3f3e3e20ed75fc38a8e86a8d9a0b4c7cf0b7b4ba748f60f47fe3b2b98dca",
+        "HKM-2021-report-mounting-3": "32d6bc6d6d8852a0511b849fb8e6808e57cfe5b72279068c5462b49f18fff13a",
+        "HKM-2021-Dec-antiquity-check-21": "1d908f20e26824e8af1b18311d57c1f695cef1b89b6cce5a83a93d32fa2b4647",
+        "HKM-2022-report-sent-mounting-4": "f6196a0c521ffdad9bea5d6358baaf7fab40b8dbaed130dff395d0f0e36f77f0",
+        "HKM-2022-report-sent-mounting-83": "546ad60b72d43efe650d85a89c8367743cfdda992cf1bd98c5591ed4989b057a",
+        "HKM-2022-report-treatment-7": "689feab8a14d2106c64d0c501114183f38055426808b6b490f92340f62e05f8a",
+        "HKM-2022-report-mould-24": "ed7786234a71cb4ecb1a6391ac67e8fa9eadf2b3eafcd11c3b3ee8f960bae99b",
+        "HKM-2023-Mar-oil-completed-3": "97ff0e9653e01663cb99f1139647a414b3c12748ee18b13a344d0b13287fc4f6",
+        "HKM-2024-report-inventory-5312": "95e705b1fe4bc2b3a3c185454d6b8338d1a9256930d9aec66b600d56f02c443e",
+        "HKM-2025-report-inventory-dual": "38ffd2afc922f10a2555e5c2a44bef1d37c378235cc6327a50a0972436ef144c",
+        "HKM-2025-report-sent-mounting-5": "cf8607b091dfc83c2f1df02f9149e722ea06330c29860567ec877bcc37a0812d",
+        "HKM-2025-report-monthly-check-894": "e36dc2cd8a049cc831c018e5d9b2a5468fe05cf152fdcbee6a7c293043bd2bbc",
+        "HKM-2020-report-environment-text": "3e6c9bedace54385950b0da7a875dda48467a94f6786801ba4ceff08c5541b83",
+        "HKM-2021-report-environment-text": "e197d782fe735d201f44c3f5c9d45f9de0a22639eabbb68d33b2f6233df980d7",
+        "HKM-2025-project-completion-no-number": "227055c16e0050d54b777d27162b51588dc7497f5aacd301908d48ce3f4e76bc",
+        "HKM-2025-environment-monitoring-text": "97d27e0b1896535a566201ded00c922671a9174945ec09fef1968613d8bf5fa5",
+        "FJU-CTCCC-environment-undated": "94e713ab13d72157f45f8cae69a103ca461e40df460442d1b13933dee53e39d7",
+        "FJU-CTCCC-preservation-teaching-policy": "0c26d990120b2c617708f26800df0a298f74b2a82579ec1868172b457b95a840"
+      }
+    },
+    "private_university_other_museums": {
+      "institution_ids": [
+        "WU-TKU-MARITIME"
+      ],
+      "record_sha256": {}
+    },
+    "art_center_scope_candidates": {
+      "institution_ids": [
+        "WU-THU-ARTCENTER"
+      ],
+      "record_sha256": {}
+    }
+  }
+}

@@ -162,6 +162,7 @@ def generate(facts, inventory, root=ROOT, shape_validator=None):
                '原核讀證據見[data/body_reviews.jsonl](../data/body_reviews.jsonl)。原狀態與歷史未因標籤改寫。\n']
     outputs['docs/ABSENCE.md'] = ('\n'.join(report) + '\n').encode()
     summ = ['# 查核格的範圍與覆蓋分母\n', f'版本v{facts["dataset_version"]}。觀察單位是候選識別×目標年格，不是修護物件或完整報告份數。\n',
+            '以下只描述公立主表與其館年查核索引。新增的[公私立分層補充](CONSERVATION_SUPPLEMENT.md)另存，不進本頁格數；原指定段未定位適用量的狀態不能用來否定後續另一來源的新增記載。\n',
             '歷史基線、全部已查核與聯集分開；另列2020–2025及期間外歷史子集。全集已包含子集，各欄不能再相加。狀態保留全部目前來源，混合狀態不以最高層級覆蓋。\n',
             '|集合|館年格數|目前來源查核則數|本版無查核格|至少一來源有已核紀錄的格|\n|---|---:|---:|---:|---:|']
     for p in cov['populations']:

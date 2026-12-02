@@ -20,6 +20,7 @@ jobs:
           python3 scripts/build_exports.py --check
           python3 scripts/selfcheck.py
           python3 scripts/stage_rates.py --check
+          python3 scripts/generate_supplement_docs.py --check
       - name: Check generated website
         run: |
           python3 scripts/build_site.py --check

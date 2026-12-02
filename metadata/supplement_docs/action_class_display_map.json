@@ -1,0 +1,80 @@
+{
+  "groups": {
+    "treatment": {
+      "label": "修護與處理",
+      "description": "修復、修護、清潔、加固、黴害處理或裝裱等原報作業。類型不表示已完工，也不保證所有物件均為本館所有。"
+    },
+    "preventive": {
+      "label": "預防性保存與維護",
+      "description": "保存環境、蟲害防治、保護包裝、保護盒與持續維護。處理頻次、物件量和一般環境文字各按原欄位保留。"
+    },
+    "examination": {
+      "label": "檢視與檢測",
+      "description": "狀況檢視、分級評估或科學檢測。檢測資料筆數與受檢物件數不同，不當成修復完成量。"
+    },
+    "inventory": {
+      "label": "盤點與整飭",
+      "description": "清點、盤點或藏品整理。累計快照不拆年度，入藏量、存量與數位化量不因此成為修護量。"
+    },
+    "mixed": {
+      "label": "混合作業",
+      "description": "同列包含多種作業，無法依來源分拆。保留原範圍，不把整列量值分配給其中一個程序。"
+    },
+    "plan": {
+      "label": "計畫",
+      "description": "來源明示的保存修護計畫、安排或處理決定。公告日期已過也不自動升為執行或完成。"
+    },
+    "procedure": {
+      "label": "一般程序與工作範圍",
+      "description": "一般保存敘述、政策、工作方案或保管移交。需依個別紀錄判斷具體事件與完成狀態，不能由類型名稱推得實績。"
+    }
+  },
+  "classes": {
+    "restoration": "treatment",
+    "conservation_treatment": "treatment",
+    "specimen_conservation": "treatment",
+    "mould_treatment": "treatment",
+    "surface_cleaning": "treatment",
+    "arrangement_mounting": "treatment",
+    "collection_reinforcement": "treatment",
+    "preventive_conservation": "preventive",
+    "preventive_care": "preventive",
+    "preventive_pest_management": "preventive",
+    "pest_management": "preventive",
+    "preventive_environmental_control": "preventive",
+    "preventive_preservation_environment": "preventive",
+    "preventive_packaging_arrangement": "preventive",
+    "protective_housing": "preventive",
+    "maintenance": "preventive",
+    "condition_inspection": "examination",
+    "condition_assessment": "examination",
+    "scientific_examination": "examination",
+    "inventory": "inventory",
+    "inventory_check": "inventory",
+    "collection_inventory": "inventory",
+    "collection_arrangement": "inventory",
+    "mixed_not_separable": "mixed",
+    "mixed_condition_handover": "mixed",
+    "mixed_condition_inspection_imaging": "mixed",
+    "mixed_condition_inventory": "mixed",
+    "mixed_exhibition_preservation": "mixed",
+    "mixed_general_collection_preservation": "mixed",
+    "mixed_inspection_housing_arrangement": "mixed",
+    "mixed_inspection_registration": "mixed",
+    "mixed_inventory_arrangement": "mixed",
+    "mixed_preservation_treatment": "mixed",
+    "mixed_registration_preservation": "mixed",
+    "mixed_treatment_digitization": "mixed",
+    "inventory_condition_check": "mixed",
+    "packaging_transport_custodial_transfer": "mixed",
+    "preventive_environment_condition_inspection": "mixed",
+    "announced_conservation_plan": "plan",
+    "preservation_policy": "procedure",
+    "public_conservation_program": "procedure",
+    "custodial_transfer_for_preservation": "procedure",
+    "general_preservation": "procedure",
+    "mixed_inventory_initial_conservation": "mixed",
+    "mixed_arrangement_recording_storage": "mixed"
+  },
+  "unknown_label": "待分類"
+}

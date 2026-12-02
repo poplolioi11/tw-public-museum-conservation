@@ -1,20 +1,20 @@
 # 分層補充資料：期間、來源與使用界線
 
-版本v0.22.0，2026-11-05。公立補查、私立藝術家／基金會館、私立大學館／典藏中心、私立大學其他博物館及名稱候選分五檔保存；它們不進原311列公立主觀測、原71組織×六年歷史索引或固定分階段比例。
+版本v0.23.0，2026-12-03。公立及相關典藏補查、私立藝術／典藏館、私立大學館／典藏中心、私立大學其他博物館及名稱候選分五檔保存；它們不進原311列公立主觀測、原71組織×六年歷史索引或固定分階段比例。
 
-本版涉及9個私立館／典藏中心（含既有朱銘）、3個既有公立候選與1個藝術中心名稱候選，不是全國館數或完整年度面板。每一識別碼都是專案查找碼，不冒充官方館所代碼。
+本版共有44個機構工作列，含父機關、籌設計畫、文獻典藏機構及分館；不是新增實體館數、全國館數或完整年度面板。逐機構角色與增量見[本輪擴充](EXPANSION_V023.md)，實際作業字串與七類展示對照見[作業對照](SUPPLEMENT_ACTION_CLASSES.md)。每一識別碼都是專案查找碼，不冒充官方館所代碼。
 
 |分層|機構工作列|帶量值紀錄|文字紀錄|資料|
 |---|---:|---:|---:|---|
-|公立既有候選補查|3|5|2|[JSON](../data/conservation_supplement/public_followup.json)／[CSV](../data/conservation_supplement/public_followup.csv)／[JSONL](../data/conservation_supplement/public_followup.jsonl)|
-|私立藝術家／基金會館|5|1|4|[JSON](../data/conservation_supplement/private_artist_museums.json)／[CSV](../data/conservation_supplement/private_artist_museums.csv)／[JSONL](../data/conservation_supplement/private_artist_museums.jsonl)|
-|私立大學館／典藏中心|3|15|6|[JSON](../data/conservation_supplement/private_university_museums.json)／[CSV](../data/conservation_supplement/private_university_museums.csv)／[JSONL](../data/conservation_supplement/private_university_museums.jsonl)|
-|私立大學其他博物館|1|0|0|[JSON](../data/conservation_supplement/private_university_other_museums.json)／[CSV](../data/conservation_supplement/private_university_other_museums.csv)／[JSONL](../data/conservation_supplement/private_university_other_museums.jsonl)|
+|公立及相關典藏補查|25|73|24|[JSON](../data/conservation_supplement/public_followup.json)／[CSV](../data/conservation_supplement/public_followup.csv)／[JSONL](../data/conservation_supplement/public_followup.jsonl)|
+|私立藝術／典藏館|12|74|18|[JSON](../data/conservation_supplement/private_artist_museums.json)／[CSV](../data/conservation_supplement/private_artist_museums.csv)／[JSONL](../data/conservation_supplement/private_artist_museums.jsonl)|
+|私立大學館／典藏中心|4|22|6|[JSON](../data/conservation_supplement/private_university_museums.json)／[CSV](../data/conservation_supplement/private_university_museums.csv)／[JSONL](../data/conservation_supplement/private_university_museums.jsonl)|
+|私立大學其他博物館|2|0|0|[JSON](../data/conservation_supplement/private_university_other_museums.json)／[CSV](../data/conservation_supplement/private_university_other_museums.csv)／[JSONL](../data/conservation_supplement/private_university_other_museums.jsonl)|
 |名稱與範圍候選|1|0|0|[JSON](../data/conservation_supplement/art_center_scope_candidates.json)／[CSV](../data/conservation_supplement/art_center_scope_candidates.csv)／[JSONL](../data/conservation_supplement/art_center_scope_candidates.jsonl)|
 
-21則帶量值、12則文字是紀錄數，不是修復合計。7則帶量值能定位作業年，14則作業年保持未知；有年份也不表示全年全量。原朱銘試辦4列維持於原獨立容器，未再計為新增。
+169則帶量值、48則文字是紀錄數，不是修復合計。本輪新增184則，其中148則量值、36則文字；37則新增量值無單一作業年，6則新增紀錄仍為公告計畫。有年份也不表示全年全量。原朱銘試辦4列維持於原獨立容器，未再計為新增。
 
-## 14則期間補核
+## v0.22.0原有14則期間補核
 
 逐則回到既存原件及相鄰館務段落後，沒有一則足以由報告年改填單一作業年。補核改為明列期間型態、來源限定與可回查旁證。會議日、發布日、學年、紀念展敘事年與作業年分開；送裱、委託或計畫不升為完成。
 
@@ -26,7 +26,7 @@
 
 中美館25件修復的資料年為2025，報告出版在2026；另一筆200件整飭修復是混合作業，期間及與25件的包含關係未確定，不相加或做差。李梅樹三件協作個案的委託、執行與關聯機構分列，不由作品、展覽年或計畫清單推權屬與完工年。
 
-## 替代官方來源與機構脈絡
+## 原有替代官方來源與機構脈絡
 
 亞洲大學校方網域的備用館站介紹正文已取得；學校單位組織入口仍連原主站，因此不宣稱正式遷站。一般志工展場服務職掌未直接給出典藏保存修護實績，本版不提升為修護人力或年度作業紀錄。新取得113、114學年度分層負責附件沒有定位美術館章，不能代替舊111學年度職掌。
 
@@ -40,6 +40,7 @@
 - 館名／作業文字、資料層、量值／文字與作業年可篩選；未知作業年是獨立選項，報告年不代填。0列館仍顯示限定說明，不當零修護。
 - 五個JSON容器各含機構、來源及紀錄；CSV／JSONL只匯出該層紀錄。空CSV保留完整欄名，null不轉0。新附表沒有併入既有SQLite觀測表。
 - [schema](../schema/conservation-supplement.schema.json)、[驗證與匯出程式](../scripts/conservation_supplement.py)及[建置清單](../metadata/conservation_supplement_build.json)可重跑。公開程式只讀已核白名單輸入，不讀私人原件或判定台帳。
+- 公開文件可由`python3 scripts/generate_supplement_docs.py --check`核對；移除`--check`可重建兩份文件及計數檔，設定在`metadata/supplement_docs/`，僅讀五個公開輸入。
 - period_kind是搜尋分類；period_label、period_basis及period_evidence保留實際來源界線。quantity_numeric只做精確原字串轉換，雙量詞保持元件與原句，沒有scalar總數。
 
 ## 權利、品質與公開範圍

@@ -1,6 +1,6 @@
 # 查找與引用
 
-文件修訂：2026-11-05。以下現行資料範圍採v0.22.0；分階段研究比例另固定採v0.18.0快照。
+文件修訂：2026-12-03。以下現行資料範圍採v0.23.0；分階段研究比例另固定採v0.18.0快照。
 
 先從[館所索引](../catalog/README.md)選館，再看資料年／跨年期間、原報作業、單位、完成語及對象範圍。[互動網站](https://poplolioi11.github.io/tw-public-museum-conservation/)依manifest辨識版本；發行與部署各由實際讀回確認。
 
@@ -8,9 +8,9 @@
 
 網站依館所、年度、作業、單位及完成狀態篩選。篩選CSV涵蓋條件下的全部結果，不限畫面分頁；[完整觀測CSV](../data/observations.csv)提供整版紀錄。列數不是唯一藏品數或完成合計。
 
-每筆有`records/{observation_id}.json`網站入口。儲存庫固定版將同一識別碼放入`catalog/records/`，例如[nmh-2020-15的v0.22.0紀錄](https://raw.githubusercontent.com/poplolioi11/tw-public-museum-conservation/v0.22.0/catalog/records/nmh-2020-15.json)。其他紀錄可沿用：
+每筆有`records/{observation_id}.json`網站入口。儲存庫固定版將同一識別碼放入`catalog/records/`，例如[nmh-2020-15的v0.23.0紀錄](https://raw.githubusercontent.com/poplolioi11/tw-public-museum-conservation/v0.23.0/catalog/records/nmh-2020-15.json)。其他紀錄可沿用：
 
-`https://raw.githubusercontent.com/poplolioi11/tw-public-museum-conservation/v0.22.0/catalog/records/{observation_id}.json`
+`https://raw.githubusercontent.com/poplolioi11/tw-public-museum-conservation/v0.23.0/catalog/records/{observation_id}.json`
 
 main供目前版查找，固定tag供引用與重現；核對實際版本、檔案雜湊及官方來源。[資料manifest](../site/manifest.json)指向完整資料及下載，[來源清單](../data/sources.csv)提供原件網址、類型、bytes與SHA；資料投影SHA不能代替原件SHA。
 
@@ -71,10 +71,13 @@ main供目前版查找，固定tag供引用與重現；核對實際版本、檔�
 
 ## 引用與使用界線
 
-v0.22.0主表仍為311列：308原報觀測、1推算、2既有脈絡，另有351個公立來源版本、636則歷史查核及501個目前葉節點。保留原詞、原量詞、期間、對象、完成語與官方定位，不做跨館總量或排名。根目錄[llms.txt](../llms.txt)只是AI導航，不能代替事實主檔或原始證據。
+v0.23.0主表仍為311列：308原報觀測、1推算、2既有脈絡，另有351個公立來源版本、636則歷史查核及501個目前葉節點。保留原詞、原量詞、期間、對象、完成語與官方定位，不做跨館總量或排名。根目錄[llms.txt](../llms.txt)只是AI導航，不能代替事實主檔或原始證據。
 
 下載SQLite以發行manifest核SHA；跨runtime重建以相同schema、全表rows與完整性核對，邏輯相同不代表原檔SHA相同。博物館人工核讀仍0／50、圖書館0／120，定位材料準備不等於人工雙校，見[人工核讀程序](MANUAL_READING.md)。經費、私人紀錄、官方原件全文及完整頁圖不重發布，詳見[公開範圍](PUBLICATION.md)。
 
-## v0.22.0分層補充
+## v0.23.0分層補充
 
 [五層附表](CONSERVATION_SUPPLEMENT.md)各有JSON／CSV／JSONL及來源，沒有加到主表、既有SQLite觀測或固定覆蓋率。網站manifest的conservation_public、conservation_private、conservation_scope各以layers連到分開的資料。data_year未知時讀period_label及period_evidence，不由報告時間推補；原source_id和期間旁證的source_id各自回查。
+
+
+本輪補充層共217則、公立及相關典藏97／私立藝術與典藏92／私立大學28，逐機構見[擴充清單](EXPANSION_V023.md)。五個補充層有各自JSON／CSV／JSONL，未併入原SQLite觀測；工作索引含父機關與籌設計畫，不能當新增實體館數。`data_year=null`可搭配`period_kind`、`period_label`與`period_evidence`理解來源限定，不能用文件年代填。

@@ -14,8 +14,25 @@ LAYERS=('public_followup','private_artist_museums','private_university_museums',
 SCHEMA='schema/conservation-supplement.schema.json'
 DIRECTORY='data/conservation_supplement'
 METADATA='metadata/conservation_supplement_build.json'
-REVIEWED_HOSTS={'www.juming.org.tw','tw.limeishu.org','yangsanlang.com.tw',
-    'www.yuyuyang.com.tw','www.tcam.museum','collections.culture.tw'}
+REVIEWED_HOSTS={'228memorialmuseum.gov.taipei',
+    'collections.culture.tw',
+    'ctwm.org.tw',
+    'culture.gov.taipei',
+    'shungye-art.org',
+    'tcmb.culture.tw',
+    'tw.limeishu.org',
+    'tzefanlee.org',
+    'www.228.org.tw',
+    'www.50.eventhtm2.com',
+    'www.chimeimuseum.org',
+    'www.ctwm.org.tw',
+    'www.fgsbmc.org.tw',
+    'www.juming.org.tw',
+    'www.museum.org.tw',
+    'www.tcam.museum',
+    'www.yokopaulfoundation.org.tw',
+    'www.yuyuyang.com.tw',
+    'yangsanlang.com.tw'}
 # Existing Juming official annual-report links use this exact CMS file area.
 REVIEWED_CMS_PREFIX='https://comet.noonspace.com/w62/ec/MsgInfo/'
 PERIOD_KINDS={'dated_event','report_context_only','cumulative_as_of',

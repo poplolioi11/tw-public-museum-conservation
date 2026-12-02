@@ -74,8 +74,8 @@ OPTIONAL_DOWNLOADS = {
     },
 }
 CONSERVATION_LAYERS = {
-    'public_followup': '既有公立館補查',
-    'private_artist_museums': '私立藝術家／基金會館',
+    'public_followup': '公立館及相關典藏補查',
+    'private_artist_museums': '私立藝術／典藏館',
     'private_university_museums': '私立大學館／典藏中心',
     'private_university_other_museums': '私立大學其他博物館',
     'art_center_scope_candidates': '名稱與範圍候選',
@@ -722,7 +722,7 @@ def expected(root, inputs):
 - [官方環境作業附表](preservation.html)：原數字、複合單位及期間證據另列；不進修護主表或公立分母，不作年度趨勢。
 - [一般保存作業文字](preservation-texts.html)：官方環控、系統支援、作業角色與流程；不填人數或待修量，不進主表與公立分母。
 - [公立館補查附表](supplement-public.html)：既有館所的限定作業記載，保留作業年、報告時間與累計界線，不進原公立分母。
-- [私立館分層補充](supplement-private.html)：藝術家／基金會館、私立大學館及其他館分檔，原朱銘試辦仍另列。
+- [私立館分層補充](supplement-private.html)：藝術／典藏館、私立大學館及其他館分檔，原朱銘試辦仍另列。
 - [名稱與範圍候選](supplement-scope.html)：機構名稱或採用範圍待釐清的獨立索引，不計入美術館數。
 - 逐筆紀錄：records/{{observation_id}}.json，含 observation、source、relations。
 - [GitHub 說明與固定發行版本]({REPOSITORY})。

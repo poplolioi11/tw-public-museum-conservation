@@ -1,5 +1,5 @@
 {
-  "dataset_version": "0.22.0",
+  "dataset_version": "0.23.0",
   "institutions": [
     {
       "identity_locator": "館舍介紹／淡江大學海事博物館／分類：私立博物館",
@@ -9,6 +9,15 @@
       "organization_id": "WU-TKU-MARITIME",
       "organization_name": "淡江大學海事博物館",
       "scope_note": "與美術館層分開；模型存量及歷史船舶資訊不當修護量。"
+    },
+    {
+      "identity_locator": "教育部輔仁大學學校資料之設立類別；正式館名見官方來源「輔仁大學：醫學人文博物館開幕」正文。",
+      "identity_source_id": "src-a1caa94091c1f9c0",
+      "identity_source_url": "https://udb.moe.edu.tw/ulist/Institution?id=000021E771B7",
+      "official_url": "https://www.fju.edu.tw/focusDetail.jsp?focusClassID=5&focusID=914",
+      "organization_id": "EXP-UNI-FJU-MEDHUM",
+      "organization_name": "輔仁大學醫學人文博物館",
+      "scope_note": "教育部資料核私立大學身分，校方2017開幕記載核館名；原文3D掃描與列印複製不視為原件修復，未定位可採保存處理量；現行營運與後續作業原件待查，0列不是零修護。"
     }
   ],
   "layer": "private_university_other_museums",
@@ -25,6 +34,26 @@
       "source_id": "src-ca7a60eb2b5f61ce",
       "title": "新北市政府館舍介紹：淡江大學海事博物館",
       "url": "https://www.museum.ntpc.gov.tw/xmdoc/cont?sid=0G297831650404214651&xsmsid=0G275735901206394658",
+      "verification_level": "original_bytes_verified"
+    },
+    {
+      "bytes": 27665,
+      "format": "HTML",
+      "pdf_pages": null,
+      "sha256": "306e0f2b5a396db59de1e2e4edff4cb89ddb1d3eb742b5e2225285fb950cd3d8",
+      "source_id": "src-306e0f2b5a396db5",
+      "title": "輔仁大學：醫學人文博物館開幕",
+      "url": "https://www.fju.edu.tw/focusDetail.jsp?focusClassID=5&focusID=914",
+      "verification_level": "original_bytes_verified"
+    },
+    {
+      "bytes": 207275,
+      "format": "HTML",
+      "pdf_pages": null,
+      "sha256": "a1caa94091c1f9c08880252e085c95807a134076805e6af45d2e1a6fb12b9abb",
+      "source_id": "src-a1caa94091c1f9c0",
+      "title": "學校資料",
+      "url": "https://udb.moe.edu.tw/ulist/Institution?id=000021E771B7",
       "verification_level": "original_bytes_verified"
     }
   ]
